@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Caminho da Graça</string>
+    <string name="tab_home">Home</string>
+    <string name="tab_biblia">Bíblia</string>
+    <string name="tab_oracoes">Orações</string>
+    <string name="tab_tercos">Terços</string>
+    <string name="tab_novenas">Novenas</string>
+    <string name="tab_liturgia">Liturgia</string>
+    <string name="tab_missa">Missa</string>
+</resources>

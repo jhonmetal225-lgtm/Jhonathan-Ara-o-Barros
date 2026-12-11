@@ -1,0 +1,6 @@
+{
+  "name": "Caminho da Graça",
+  "description": "Oração diária, liturgia com áudio, Bíblia católica completa, terços, novenas, folheto da missa e exame de consciência.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
